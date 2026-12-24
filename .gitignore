@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Local pairing token for the TV (contains a SmartCast auth token — do not commit)
+deploy/tv-session.json
+
+# Dynamic debugger port cache written by tools/netcheck.py
+**/.debug-port

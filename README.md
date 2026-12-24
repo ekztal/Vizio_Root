@@ -14,6 +14,7 @@ Enable the stock SSH daemon (`root`) on a **Vizio V655-J09 running firmware
 > vulnerable handler is version-specific. **Use only on a TV you own.** The
 > result is a root shell with the stock default password; see
 > [Security](#security).
+<img width="661" height="610" alt="image" src="https://github.com/user-attachments/assets/25c4e77a-5755-4a2f-9ff2-ae2ec40f399e" />
 
 ## How it works
 
